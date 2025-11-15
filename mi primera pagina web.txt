@@ -1,0 +1,49 @@
+<html>
+<head>
+<title> INSERTAR IMAGENES </TITLE>
+</head>
+<body>
+     <img src="download.jpg">
+     <img src="images.jpg">
+
+          <li>lunes</li>   
+          <li>martes</li>   
+          <li>miercoles</li>   
+          <li>jueves</li>   
+          <li>viernes</li>   
+        </ol></font>
+        <font size="50"><ul>
+          <li>lunes</li>   
+          <li>martes</li>   
+          <li>miercoles</li>   
+          <li>jueves</li>   
+          <li>viernes</li> 
+        </ul></font>
+<table border="5">
+    <tr>
+ 
+       <td>lunes</td>
+       <td>martes</td>
+       <td>miercoles</td>
+       <td>jueves</td>
+       <td>viernes</td>
+    </tr>
+      <tr>
+       <td>uno</td>
+       <td>dos</td>
+       <td>tres</td>
+       <td>cuatro</td>
+       <td>cinco</td>
+     </tr>
+ <tr>
+       <td>1</td>
+       <td>2</td>
+       <td>3</td>
+       <td>4</td>
+       <td>5</td>
+     </tr>
+
+</table>
+</body>
+   <p> <nosotros de dia>
+</html
